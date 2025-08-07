@@ -1,0 +1,74 @@
+{
+  "imageFour": "/images/John.png",
+  "firstNameFour": "Jon",
+  "lastNameSix": "Morales",
+  "imageThree": "/images/Caroline.png",
+  "firstNameThree": "Caroline",
+  "bioTwo": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping.",
+  "lastNameOne": "Hepworth",
+  "bioSeven": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping.",
+  "firstNameSix": "Paige",
+  "imageSix": "/images/Paige.png",
+  "lastNameFour": "Lancaster",
+  "lastNameTwo": "Lawrence",
+  "firstNameOne": "Jem",
+  "imageOne": "/images/Jem.png",
+  "lastNameSeven": "Martinez",
+  "firstNameFive": "Ian",
+  "imageFive": "/images/Ian.png",
+  "bioFour": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping.",
+  "firstNameTwo": "Cameron",
+  "imageTwo": "/images/Cameron.png",
+  "firstNameSeven": "Rafael",
+  "imageSeven": "/images/Rafael.png",
+  "lastNameFive": "Porter",
+  "bioThree": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping.",
+  "bioSix": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping.",
+  "bioFive": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping.",
+  "teamMembers": [
+    {
+      "firstName": "Jem",
+      "lastName": "Hepworth",
+      "image": "/images/Jem.png",
+      "bio": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping."
+    },
+    {
+      "firstName": "Cameron",
+      "lastName": "Lawrence",
+      "image": "/images/Cameron.png",
+      "bio": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping."
+    },
+    {
+      "firstName": "Caroline",
+      "lastName": "Candas",
+      "image": "/images/Caroline.png",
+      "bio": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping."
+    },
+    {
+      "firstName": "Jon",
+      "lastName": "Lancaster",
+      "image": "/images/John.png",
+      "bio": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping."
+    },
+    {
+      "firstName": "Ian",
+      "lastName": "Porter",
+      "image": "/images/Ian.png",
+      "bio": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping."
+    },
+    {
+      "firstName": "Paige",
+      "lastName": "Morales",
+      "image": "/images/Paige.png",
+      "bio": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping."
+    },
+    {
+      "firstName": "Rafael",
+      "lastName": "Martinez",
+      "bio": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping.",
+      "image": "/images/Rafael.png"
+    }
+  ],
+  "lastNameThree": "Candas",
+  "bioOne": "One club. One team. One family. The RAFA Racing Team has already made a name for themselves as a team to watch, with numerous wins and numerous podiums over the last two seasons. And they show no signs of stopping."
+}

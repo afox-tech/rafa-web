@@ -1,0 +1,57 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "contact"
+    label: "Contact Page"
+    folder: "public/content/contact"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    format: json
+    extension: json
+    description: "This section allows you to manage the content for the Contact Page. Add or Edit details by click below."
+    summary: "Add or edit contacts here. Contact should have a Title, Brand Partnership Email, Membership Email, and Address."
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Brand Partnership Email", name: "brandEmail", widget: "string" }
+      - { label: "Membership Email", name: "membershipEmail", widget: "string" }
+ #     - { label: "Address", name: "address", widget: "string" }
+
+  - name: "about"
+    label: "About Page"
+    folder: "public/content/about"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    format: json
+    extension: json
+    description: "This section allows you to manage the content for the About Page. Add team members and their details by click below."
+    summary: "Add or remove team members here. About should have Each member with first name, last name, image, and bio."
+    fields:
+      - label: "Team Members"
+        name: "teamMembers"
+        widget: "list"
+        hint: "Add, Edit or remove team members."
+        fields:
+          - { label: "First Name", name: "firstName", widget: "string" }
+          - { label: "Last Name", name: "lastName", widget: "string" }
+          - { label: "Image", name: "image", widget: "image", required: true }
+          - { label: "Bio", name: "bio", widget: "string" }
+
+  - name: "career"
+    label: "Career Page"
+    folder: "public/content/career"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    format: json
+    extension: json
+    description: "This section allows you to manage the content for the Career Page. Add or Edit job-related details by clicking below."
+    summary: "Add or edit career-related information here. The career section should include Job Title, Job Description, Application Email, and Address."
+    fields:
+      - { label: "Job Title", name: "title", widget: "string" }
+      - { label: "Job Description", name: "description", widget: "text" }
+      - { label: "Application Email", name: "email", widget: "string" }
+     # - { label: "Address", name: "address", widget: "string" }

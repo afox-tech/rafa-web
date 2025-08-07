@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Carter+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Carter+One&family=Monoton&display=swap");
+
+@font-face {
+  font-family: firstaid;
+  src: url(../../Font/FirstAidKit.woff);
+}
+@media (max-width: 800px) {
+  .Sec4CardHeading-static {
+    font-size: 2rem !important;
+  }
+}
+
+.paragraph {
+  line-height: 1.6rem;
+  font-weight: 300;
+  font-size: 1rem;
+  font-family: Titillium Web;
+}
+@media (max-width: 500px) {
+  .card-body {
+    padding: 0px !important;
+  }
+  .performance {
+    font-size: 2.8rem;
+    line-height: 2.4rem;
+    /* height: 150px; */
+  }
+}
+.section-03 {
+  background-color: transparent !important;
+}
+
+/* .section > div{
+    background-color: transparent !important;
+} */
+
+#CardSection3 {
+  background-color: transparent !important;
+}
+
+.card-content {
+  z-index: 0;
+}
+/* .body-div {
+    min-height: 100vh;
+    background: #f4f4f4;
+    padding: 20px;
+  }
+
+  .container-class {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+  }
+
+  .card {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    width: 80%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  } */
+.section-05 {
+  height: auto;
+  background-color: white;
+}
+.featured {
+  height: 100vh;
+}
